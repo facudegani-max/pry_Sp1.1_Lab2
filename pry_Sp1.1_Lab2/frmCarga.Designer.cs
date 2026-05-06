@@ -37,6 +37,7 @@ namespace pry_Sp1._1_Lab2
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmCarga));
             grpRepuesto = new GroupBox();
             lblCodigo = new Label();
             txtCodigo = new TextBox();
@@ -209,7 +210,7 @@ namespace pry_Sp1._1_Lab2
             btnSalir.UseVisualStyleBackColor = true;
             btnSalir.Click += btnSalir_Click;
             // 
-            // Form1
+            // frmCarga
             // 
             ClientSize = new Size(824, 151);
             Controls.Add(grpRepuesto);
@@ -218,7 +219,8 @@ namespace pry_Sp1._1_Lab2
             Controls.Add(btnCancelar);
             Controls.Add(btnConsultar);
             Controls.Add(btnSalir);
-            Name = "Form1";
+            Icon = (Icon)resources.GetObject("$this.Icon");
+            Name = "frmCarga";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "AUTOCOR - Repuestos";
             Load += Form1_Load;

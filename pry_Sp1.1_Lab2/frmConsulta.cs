@@ -86,5 +86,10 @@ namespace pry_Sp1._1_Lab2
         {
             this.Close();
         }
+
+        private void dgvRepuestos_CellContentClick(object sender, DataGridViewCellEventArgs e)
+        {
+
+        }
     }
 }

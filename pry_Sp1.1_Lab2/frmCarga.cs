@@ -24,6 +24,12 @@ namespace pry_Sp1._1_Lab2
             // Configurar archivo
             archivo.NombreArchivo = PATH_ARCHIVO;
 
+            //Limpiar archivo al iniciar la aplicación
+            if (System.IO.File.Exists(PATH_ARCHIVO))
+            {
+                System.IO.File.Delete(PATH_ARCHIVO);
+            }
+
             // Cargar marcas
             cmbMarca.Items.Clear();
             cmbMarca.Items.Add("Marca A");

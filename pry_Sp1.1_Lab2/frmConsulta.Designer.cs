@@ -30,6 +30,7 @@ namespace pry_Sp1._1_Lab2
 
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmConsulta));
             label1 = new Label();
             cmbMarca = new ComboBox();
             grpOrigen = new GroupBox();
@@ -133,6 +134,7 @@ namespace pry_Sp1._1_Lab2
             dgvRepuestos.ReadOnly = true;
             dgvRepuestos.Size = new Size(760, 380);
             dgvRepuestos.TabIndex = 5;
+            dgvRepuestos.CellContentClick += dgvRepuestos_CellContentClick;
             // 
             // frmConsulta
             // 
@@ -143,6 +145,7 @@ namespace pry_Sp1._1_Lab2
             Controls.Add(btnConsultar);
             Controls.Add(btnSalir);
             Controls.Add(dgvRepuestos);
+            Icon = (Icon)resources.GetObject("$this.Icon");
             Name = "frmConsulta";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "AUTOCOR - Consulta";
